@@ -1,0 +1,37 @@
+# =====================
+# Frontend (React / Node)
+# =====================
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+frontend/.cache/
+frontend/.vite/
+
+# =====================
+# Backend (Spring Boot / Maven)
+# =====================
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+backend/*.class
+backend/.env
+backend/application-local.properties
+*.log
+
+# =====================
+# IDE / Editor
+# =====================
+.idea/
+.vscode/
+*.iml
+*.suo
+*.user
+.DS_Store
+Thumbs.db
+
+# =====================
+# OS Files
+# =====================
+desktop.ini

@@ -1,0 +1,67 @@
+/* ══════════════════════════════════════
+   GLASSMORPHISM — TASK FORM (standalone)
+   ══════════════════════════════════════ */
+
+.task-form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  gap: 14px;
+  background: rgba(30, 20, 60, 0.85);
+  backdrop-filter: blur(30px);
+  -webkit-backdrop-filter: blur(30px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 20px;
+  box-shadow:
+    0 16px 48px rgba(0, 0, 0, 0.5),
+    inset 0 1px 0 rgba(255, 255, 255, 0.1);
+  padding: 28px 24px;
+}
+
+.task-form input,
+.task-form textarea {
+  width: 100%;
+  padding: 13px 16px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 10px;
+  color: #fff;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.task-form input:focus,
+.task-form textarea:focus {
+  background: rgba(255, 255, 255, 0.11);
+  border-color: rgba(167, 139, 250, 0.7);
+  box-shadow: 0 0 0 3px rgba(167, 139, 250, 0.15);
+}
+
+.task-form textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.save-task-btn {
+  padding: 13px;
+  background: linear-gradient(135deg, #7c3aed, #a855f7);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  box-shadow: 0 4px 16px rgba(124, 58, 237, 0.35);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.save-task-btn:hover {
+  background: linear-gradient(135deg, #6d28d9, #9333ea);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 22px rgba(124, 58, 237, 0.5);
+}
+
+.save-task-btn:active {
+  transform: translateY(0);
+}
