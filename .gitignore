@@ -18,6 +18,7 @@ backend/.mvn/wrapper/maven-wrapper.jar
 backend/*.class
 backend/.env
 backend/application-local.properties
+backend/src/main/resources/application.properties
 *.log
 
 # =====================
